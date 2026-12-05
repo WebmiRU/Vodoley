@@ -1,0 +1,46 @@
+﻿Ref,Value / candidate,Footprint,Side,Notes
+U1,ATmega8A-AU / ATmega328P-AU,TQFP32_7x7_P0.8_Hand,B,"16 MHz, external clock fuse configuration"
+U2,MAX7219CWG+,SOIC24W_7.5x15.4_P1.27_Hand,B,
+DS1,8041AS-1,8041AS_TypeI_21.9mm,F,User confirmed 21.9 mm rows; Type-I pinout; pitch 2.54 mm; hole 1.0 mm
+U3,LM2596S-5.0/NOPB,TO263_5_Hand,B,"5 V fixed, local switching loop must be reviewed"
+Q1,IRLZ44NSTRLPBF,TO263_3_Hand,B,55 V logic level; verify actual current/thermal
+Q2,MMBT2222A,SOT23_Hand,B,5 V active buzzer up to 30 mA assumed
+L1,33uH shielded >=3A,Inductor_12x12_Hand,B,Candidate SRP1265A-330M; footprint provisional
+D1,SS34,SMB_Hand,B,
+D2,SS34,SMB_Hand,B,
+D3,SS56,SMC_Hand,B,
+D4,SMBJ20A,SMB_Hand,B,
+D5,SS14,SMB_Hand,B,
+C1,100uF 35V low ESR,CP_SMD_D8_Hand,B,
+C2,220uF 16V low ESR,CP_SMD_D8_Hand,B,
+C3,47uF 10V low ESR,CP_SMD_D6.3_Hand,B,
+C4,470uF 35V,CP_SMD_D10_Hand,B,
+C5,100nF 50V X7R,1206_Hand,B,
+C6,100nF 50V X7R,1206_Hand,B,
+C7,100nF 50V X7R,1206_Hand,B,
+C8,100nF 50V X7R,1206_Hand,B,
+C9,100nF 50V X7R,1206_Hand,B,
+C10,22pF C0G,1206_Hand,B,
+C11,22pF C0G,1206_Hand,B,
+C12,100nF 50V X7R,1206_Hand,B,
+C13,100nF 50V X7R,1206_Hand,B,
+R1,33k 1%,1206_Hand,B,
+R2,10k,1206_Hand,B,
+R3,100R,1206_Hand,B,
+R4,47k,1206_Hand,B,
+R5,1k,1206_Hand,B,
+R6,47k,1206_Hand,B,
+R7,4.7k,1206_Hand,B,
+R8,1k,1206_Hand,B,
+R9,10k,1206_Hand,B,
+Y1,16MHz CL18pF,HC49US_THT,B,Solder trimmed from front; verify crystal CL
+J1,POWER_10-18V,WirePads_2_5_3.8,B,"SMD wire solder pads, strain relief external"
+J2,PUMP,WirePads_2_6_4,B,"SMD wire solder pads, strain relief external"
+J3,YF-S201,WirePads_3_4_2.8,B,"SMD wire solder pads, strain relief external"
+J4,BUTTONS,WirePads_6_3.8_2.7,B,"SMD wire solder pads, strain relief external"
+J5,BUZZER_5V,WirePads_2_5_3,B,"SMD wire solder pads, strain relief external"
+J6,AVR ISP 2x3,ISP_SMD_P2.54,B,Use pogo pins or solder cable; AVRISP mkII target externally powered
+H1,M3,MountingHole_3.2,F,
+H2,M3,MountingHole_3.2,F,
+H3,M3,MountingHole_3.2,F,
+H4,M3,MountingHole_3.2,F,

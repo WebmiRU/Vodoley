@@ -1,0 +1,4 @@
+(sym_lib_table
+ (version 7)
+ (lib (name "Vodoley")(type "Legacy")(uri "${KIPRJMOD}/Vodoley.lib")(options "")(descr "Vodoley draft symbols"))
+)
