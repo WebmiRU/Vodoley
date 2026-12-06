@@ -59,3 +59,4 @@ J12,PD6,ButtonPair_THT_P2.54,B,"Optional expansion; GPIO; internal pull-up may b
 J14,PD5,ButtonPair_THT_P2.54,B,"Optional expansion; GPIO; internal pull-up may be enabled in firmware"
 J17,PD4,ButtonPair_THT_P2.54,B,"Optional expansion; GPIO; internal pull-up may be enabled in firmware"
 R10,22R 0.25W,1206_Hand,B,"Volume adjustment; 0R full volume or try 22–100R; verify start-up and power rating"
+J5,BUZZ_EXT optional 1x2 2.54mm,ButtonPair_THT_P2.54,B,"Remote 5 V buzzer alternative to BZ1; do not populate both; shared R10"
