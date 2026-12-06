@@ -37,7 +37,7 @@ Y1,16MHz CL18pF,HC49US_THT,B,Solder trimmed from front; verify crystal CL
 J1,POWER_10-18V,TerminalBlock_MPT_2_P2.54,B,"Phoenix Contact 1725656; 2.54 mm pitch, 6 A nominal, 1.1 mm plated drills; verify final mechanical drawing and thermal rating"
 J2,PUMP,TerminalBlock_MPT_2_P2.54,B,"Phoenix Contact 1725656; 2.54 mm pitch, 6 A nominal, 1.1 mm plated drills; verify final mechanical drawing and thermal rating"
 J3,YF-S201,WirePads_3_4_2.8,B,"SMD wire solder pads, strain relief external"
-J5,BUZZER_5V,WirePads_2_5_3,B,"SMD wire solder pads, strain relief external"
+BZ1,5V active buzzer,Buzzer_D12_P8_THT,B,"User measured diameter 12 mm pitch 8 mm; verify height polarity and current"
 H1,M3,MountingHole_3.2,F,
 H2,M3,MountingHole_3.2,F,
 H3,M3,MountingHole_3.2,F,
@@ -58,3 +58,4 @@ J13,PD7,ButtonPair_THT_P2.54,B,"Optional expansion; GPIO; internal pull-up may b
 J12,PD6,ButtonPair_THT_P2.54,B,"Optional expansion; GPIO; internal pull-up may be enabled in firmware"
 J14,PD5,ButtonPair_THT_P2.54,B,"Optional expansion; GPIO; internal pull-up may be enabled in firmware"
 J17,PD4,ButtonPair_THT_P2.54,B,"Optional expansion; GPIO; internal pull-up may be enabled in firmware"
+R10,22R 0.25W,1206_Hand,B,"Volume adjustment; 0R full volume or try 22–100R; verify start-up and power rating"
