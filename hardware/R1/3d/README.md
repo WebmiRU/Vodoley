@@ -1,0 +1,3 @@
+# Local 3D models
+
+Original simplified VRML visualization models, stored with the project. Display geometry follows XLITX 8041AS Type-I drawing (71.6 x 25.8 x 8.5 mm, row spacing 21.9 mm, pitch 2.54 mm). Other packages are approximate, not manufacturer-certified mechanical models; check exact selected part heights and dimensions before enclosure or production. Pin headers are shown as optional male headers, bare wire solder pads and mounting holes deliberately have no model. Models are attached to the PCB instances, not yet to library footprints. No copper, pad, or net changes. KiCad visual rendering must be checked locally.

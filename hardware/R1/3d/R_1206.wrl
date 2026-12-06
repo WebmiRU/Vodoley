@@ -1,0 +1,7 @@
+#VRML V2.0 utf8
+# Vodoley illustrative package model; dimensions in KiCad 0.1-inch units.
+Group { children [
+Transform { translation 0 0 0.12795 children [ Shape { appearance Appearance { material Material { diffuseColor 0.075 0.075 0.08 specularColor 0.18 0.18 0.18 shininess 0.28 } } geometry Box { size 1.25984 0.62992 0.25591 } } ] }
+Transform { translation -0.52756 0 0.12795 children [ Shape { appearance Appearance { material Material { diffuseColor 0.67 0.68 0.71 specularColor 0.18 0.18 0.18 shininess 0.28 } } geometry Box { size 0.21654 0.64173 0.27165 } } ] }
+Transform { translation 0.52756 0 0.12795 children [ Shape { appearance Appearance { material Material { diffuseColor 0.67 0.68 0.71 specularColor 0.18 0.18 0.18 shininess 0.28 } } geometry Box { size 0.21654 0.64173 0.27165 } } ] }
+] }

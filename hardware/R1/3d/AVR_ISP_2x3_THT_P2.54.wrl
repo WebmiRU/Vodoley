@@ -1,0 +1,11 @@
+#VRML V2.0 utf8
+# Vodoley illustrative package model; dimensions in KiCad 0.1-inch units.
+Group { children [
+Transform { translation 0 0 0.49213 children [ Shape { appearance Appearance { material Material { diffuseColor 0.075 0.075 0.08 specularColor 0.18 0.18 0.18 shininess 0.28 } } geometry Box { size 2 3 0.98425 } } ] }
+Transform { translation -0.5 1 0.84646 children [ Shape { appearance Appearance { material Material { diffuseColor 0.82 0.65 0.25 specularColor 0.18 0.18 0.18 shininess 0.28 } } geometry Box { size 0.25197 0.25197 3.58268 } } ] }
+Transform { translation 0.5 1 0.84646 children [ Shape { appearance Appearance { material Material { diffuseColor 0.82 0.65 0.25 specularColor 0.18 0.18 0.18 shininess 0.28 } } geometry Box { size 0.25197 0.25197 3.58268 } } ] }
+Transform { translation -0.5 0 0.84646 children [ Shape { appearance Appearance { material Material { diffuseColor 0.82 0.65 0.25 specularColor 0.18 0.18 0.18 shininess 0.28 } } geometry Box { size 0.25197 0.25197 3.58268 } } ] }
+Transform { translation 0.5 0 0.84646 children [ Shape { appearance Appearance { material Material { diffuseColor 0.82 0.65 0.25 specularColor 0.18 0.18 0.18 shininess 0.28 } } geometry Box { size 0.25197 0.25197 3.58268 } } ] }
+Transform { translation -0.5 -1 0.84646 children [ Shape { appearance Appearance { material Material { diffuseColor 0.82 0.65 0.25 specularColor 0.18 0.18 0.18 shininess 0.28 } } geometry Box { size 0.25197 0.25197 3.58268 } } ] }
+Transform { translation 0.5 -1 0.84646 children [ Shape { appearance Appearance { material Material { diffuseColor 0.82 0.65 0.25 specularColor 0.18 0.18 0.18 shininess 0.28 } } geometry Box { size 0.25197 0.25197 3.58268 } } ] }
+] }
