@@ -34,8 +34,8 @@ R7,4.7k,1206_Hand,B,
 R8,1k,1206_Hand,B,
 R9,10k,1206_Hand,B,
 Y1,16MHz CL18pF,HC49US_THT,B,Solder trimmed from front; verify crystal CL
-J1,POWER_10-18V,WirePads_2_5_3.8,B,"SMD wire solder pads, strain relief external"
-J2,PUMP,WirePads_2_6_4,B,"SMD wire solder pads, strain relief external"
+J1,POWER_10-18V,TerminalBlock_MPT_2_P2.54,B,"Phoenix Contact 1725656; 2.54 mm pitch, 6 A nominal, 1.1 mm plated drills; verify final mechanical drawing and thermal rating"
+J2,PUMP,TerminalBlock_MPT_2_P2.54,B,"Phoenix Contact 1725656; 2.54 mm pitch, 6 A nominal, 1.1 mm plated drills; verify final mechanical drawing and thermal rating"
 J3,YF-S201,WirePads_3_4_2.8,B,"SMD wire solder pads, strain relief external"
 J5,BUZZER_5V,WirePads_2_5_3,B,"SMD wire solder pads, strain relief external"
 H1,M3,MountingHole_3.2,F,
