@@ -1,0 +1,5 @@
+# R1.1 — power and footprint review
+
+- Main supply: external nominal 12 V DC power supply. Backup battery may supply 13–14 V. Pump receives input voltage directly (no regulated motor rail); only use voltage permitted by the pump. Nominal logic input design target 10–18 V, not permission to feed a 12 V motor with 18 V.
+- Keep LM2596S-5.0 buck regulator for reduced thermal stress. L1 is not part of the pump circuit. Final inductor and capacitor selection, footprints, switching loop, and thermal validation are still required. 5 A pump design margin is a target, not a validated rating. No integrated battery charger or automatic transfer is implied.
+- User's DRC(2).rpt: 0 errors, 0 unconnected pads, 45 warnings (44 library mismatches on rear footprints, C12 silkscreen). Rear footprint coordinate convention normalized via 180-degree local reparameterization, preserving calculated physical pad positions, nets and tracks. C12 reference relocated. Re-run KiCad DRC; this environment cannot run KiCad. Do not update footprints from library or order boards until verification.
