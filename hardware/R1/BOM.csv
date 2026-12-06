@@ -37,10 +37,14 @@ Y1,16MHz CL18pF,HC49US_THT,B,Solder trimmed from front; verify crystal CL
 J1,POWER_10-18V,WirePads_2_5_3.8,B,"SMD wire solder pads, strain relief external"
 J2,PUMP,WirePads_2_6_4,B,"SMD wire solder pads, strain relief external"
 J3,YF-S201,WirePads_3_4_2.8,B,"SMD wire solder pads, strain relief external"
-J4,BUTTONS,WirePads_6_3.8_2.7,B,"SMD wire solder pads, strain relief external"
 J5,BUZZER_5V,WirePads_2_5_3,B,"SMD wire solder pads, strain relief external"
-J6,AVR ISP 2x3,ISP_SMD_P2.54,B,Use pogo pins or solder cable; AVRISP mkII target externally powered
 H1,M3,MountingHole_3.2,F,
 H2,M3,MountingHole_3.2,F,
 H3,M3,MountingHole_3.2,F,
 H4,M3,MountingHole_3.2,F,
+J4,B1,ButtonPair_THT_P2.54,B,"Optional 1x2 male/female header or wires; 2.54 mm pitch; plated drill 1.0 mm"
+J7,B2,ButtonPair_THT_P2.54,B,"Optional 1x2 male/female header or wires; 2.54 mm pitch; plated drill 1.0 mm"
+J8,B3,ButtonPair_THT_P2.54,B,"Optional 1x2 male/female header or wires; 2.54 mm pitch; plated drill 1.0 mm"
+J9,B4,ButtonPair_THT_P2.54,B,"Optional 1x2 male/female header or wires; 2.54 mm pitch; plated drill 1.0 mm"
+J10,B5,ButtonPair_THT_P2.54,B,"Optional 1x2 male/female header or wires; 2.54 mm pitch; plated drill 1.0 mm"
+J6,ISP,AVR_ISP_2x3_THT_P2.54,B,"Standard AVR ISP 2x3, 2.54 mm pitch; pin 1 square; target externally powered"
